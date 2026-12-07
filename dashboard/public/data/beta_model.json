@@ -1,6 +1,6 @@
 {
  "meta": {
-  "fetched_at": "2026-12-08T06:58+09:00",
+  "fetched_at": "2026-12-08T07:31+09:00",
   "vkospi_source": "krx+proxy",
   "kr_credit_source": "ecos",
   "tickers": {
@@ -93,12 +93,12 @@
    "chg_10d": 0.086
   },
   "USDKRW": {
-   "value": 1312.63,
-   "chg_10d": -31.6801
+   "value": 1312.8199,
+   "chg_10d": -31.4901
   },
   "DXY": {
-   "value": 104.653,
-   "chg_10d": 0.333
+   "value": 104.644,
+   "chg_10d": 0.324
   },
   "BAA_SPREAD": {
    "value": 1.52,
@@ -2469,12 +2469,12 @@
    },
    "as_of": "2026-12-07",
    "allocation": {
-    "trend_score": -0.7466852392134106,
+    "trend_score": -0.7466852370342735,
     "risk_score": 0.3389093235243379,
-    "base_weight": 0.7379972141179884,
+    "base_weight": 0.737997214444859,
     "risk_deduction": 0.06778186470486758,
-    "stock_weight": 0.6702153494131208,
-    "cash_weight": 0.3297846505868792,
+    "stock_weight": 0.6702153497399914,
+    "cash_weight": 0.3297846502600086,
     "regime": 3,
     "regime_name": "하락 방어",
     "regime_raw": 3
@@ -7165,7 +7165,7 @@
       "trend": -0.6684,
       "risk": 0.2934,
       "target": 0.6911,
-      "executed": 0.6888,
+      "executed": 0.6887,
       "regime": 3,
       "regime_name": "하락 방어"
      },
@@ -7212,7 +7212,7 @@
       "trend": -0.9114,
       "risk": 0.5928,
       "target": 0.6,
-      "executed": 0.6053,
+      "executed": 0.6051,
       "regime": 4,
       "regime_name": "최대 방어 / 공포"
      }
@@ -7266,7 +7266,7 @@
       "trend": -0.933,
       "risk": 0.5861,
       "target": 0.6,
-      "executed": 0.6242,
+      "executed": 0.6241,
       "regime": 4,
       "regime_name": "최대 방어 / 공포"
      },
@@ -7289,7 +7289,7 @@
       "trend": -0.8221,
       "risk": 0.6109,
       "target": 0.6045,
-      "executed": 0.6334,
+      "executed": 0.6333,
       "regime": 4,
       "regime_name": "최대 방어 / 공포"
      },
@@ -7305,7 +7305,7 @@
       "trend": -0.9566,
       "risk": 0.5764,
       "target": 0.6,
-      "executed": 0.6113,
+      "executed": 0.6112,
       "regime": 4,
       "regime_name": "최대 방어 / 공포"
      }
