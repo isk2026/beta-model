@@ -1,6 +1,6 @@
 {
  "meta": {
-  "fetched_at": "2026-12-08T16:31+09:00",
+  "fetched_at": "2026-12-08T16:41+09:00",
   "vkospi_source": "krx+proxy",
   "kr_credit_source": "ecos",
   "tickers": {
@@ -2469,12 +2469,12 @@
    },
    "as_of": "2026-12-07",
    "allocation": {
-    "trend_score": -0.7466852392134098,
+    "trend_score": -0.7466852392193173,
     "risk_score": 0.3389093235243379,
-    "base_weight": 0.7379972141179885,
+    "base_weight": 0.7379972141171024,
     "risk_deduction": 0.06778186470486758,
-    "stock_weight": 0.6702153494131209,
-    "cash_weight": 0.3297846505868791,
+    "stock_weight": 0.6702153494122348,
+    "cash_weight": 0.3297846505877652,
     "regime": 3,
     "regime_name": "하락 방어",
     "regime_raw": 3
