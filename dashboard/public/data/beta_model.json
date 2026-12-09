@@ -1,6 +1,6 @@
 {
  "meta": {
-  "fetched_at": "2026-12-10T07:31+09:00",
+  "fetched_at": "2026-12-10T07:47+09:00",
   "vkospi_source": "krx+proxy",
   "kr_credit_source": "ecos",
   "tickers": {
@@ -93,12 +93,12 @@
    "chg_10d": 0.089
   },
   "USDKRW": {
-   "value": 1317.62,
-   "chg_10d": -25.03
+   "value": 1317.66,
+   "chg_10d": -24.99
   },
   "DXY": {
-   "value": 104.59,
-   "chg_10d": 0.92
+   "value": 104.575,
+   "chg_10d": 0.905
   },
   "BAA_SPREAD": {
    "value": 1.55,
@@ -2469,12 +2469,12 @@
    },
    "as_of": "2026-12-09",
    "allocation": {
-    "trend_score": -0.7610503266551043,
+    "trend_score": -0.7610503281178216,
     "risk_score": 0.31382877583580293,
-    "base_weight": 0.7358424510017343,
+    "base_weight": 0.7358424507823267,
     "risk_deduction": 0.06276575516716058,
-    "stock_weight": 0.6730766958345737,
-    "cash_weight": 0.32692330416542625,
+    "stock_weight": 0.6730766956151661,
+    "cash_weight": 0.32692330438483386,
     "regime": 3,
     "regime_name": "하락 방어",
     "regime_raw": 3
@@ -7305,7 +7305,7 @@
       "trend": -0.9487,
       "risk": 0.5442,
       "target": 0.6,
-      "executed": 0.6279,
+      "executed": 0.6278,
       "regime": 4,
       "regime_name": "최대 방어 / 공포"
      }
