@@ -1,6 +1,6 @@
 {
  "meta": {
-  "fetched_at": "2026-12-15T14:20+09:00",
+  "fetched_at": "2026-12-15T16:04+09:00",
   "vkospi_source": "krx+proxy",
   "kr_credit_source": "ecos",
   "tickers": {
@@ -82,7 +82,7 @@
  "macro": {
   "VIX": {
    "value": 24.61,
-   "chg_10d": 2.65
+   "chg_10d": 5.35
   },
   "VKOSPI": {
    "value": 58.4,
@@ -90,43 +90,43 @@
   },
   "US10Y": {
    "value": 4.859,
-   "chg_10d": -0.064
+   "chg_10d": -0.195
   },
   "USDKRW": {
    "value": 1323.3199,
-   "chg_10d": -8.15
+   "chg_10d": -0.66
   },
   "DXY": {
    "value": 105.92,
-   "chg_10d": 1.53
+   "chg_10d": 1.2
   },
   "BAA_SPREAD": {
    "value": 1.6,
-   "chg_10d": 0.02
+   "chg_10d": 0.04
   },
   "KR_CREDIT": {
    "value": 0.691,
-   "chg_10d": 0.031
+   "chg_10d": 0.03
   },
   "BREADTH_EW": {
-   "value": 0.0721,
-   "chg_10d": 0.0311
+   "value": 0.079,
+   "chg_10d": 0.0385
   },
   "BREADTH_SECT": {
    "value": 0.6364,
-   "chg_10d": 0.2727
+   "chg_10d": 0.3636
   },
   "HY_SPREAD": {
    "value": 3.8,
-   "chg_10d": 0.2
+   "chg_10d": 0.29
   },
   "CCC_BB": {
    "value": 11.5,
-   "chg_10d": -0.08
+   "chg_10d": 0.03
   },
   "KR_FOREIGN_60D": {
    "value": -0.0114,
-   "chg_10d": 0.0006
+   "chg_10d": -0.0002
   }
  },
  "markets": {
@@ -2469,12 +2469,12 @@
    },
    "as_of": "2026-12-14",
    "allocation": {
-    "trend_score": -0.7987949693461117,
+    "trend_score": -0.7987949693482774,
     "risk_score": 0.3859716445939432,
-    "base_weight": 0.7301807545980832,
+    "base_weight": 0.7301807545977583,
     "risk_deduction": 0.07719432891878864,
-    "stock_weight": 0.6529864256792945,
-    "cash_weight": 0.34701357432070545,
+    "stock_weight": 0.6529864256789697,
+    "cash_weight": 0.3470135743210303,
     "regime": 3,
     "regime_name": "하락 방어",
     "regime_raw": 3
@@ -4798,14 +4798,14 @@
   "KR": {
    "label": "한국",
    "index_weights": null,
-   "as_of": "2026-12-14",
+   "as_of": "2026-12-15",
    "allocation": {
-    "trend_score": -0.774661449181967,
-    "risk_score": 0.33854400579500177,
-    "base_weight": 0.7338007826227049,
-    "risk_deduction": 0.06770880115900035,
-    "stock_weight": 0.6660919814637045,
-    "cash_weight": 0.3339080185362955,
+    "trend_score": -0.7769640241299574,
+    "risk_score": 0.33639261137269105,
+    "base_weight": 0.7334553963805064,
+    "risk_deduction": 0.06727852227453822,
+    "stock_weight": 0.6661768741059682,
+    "cash_weight": 0.33382312589403185,
     "regime": 3,
     "regime_name": "하락 방어",
     "regime_raw": 3
@@ -4813,13 +4813,13 @@
    "executed_weight": 0.6453,
    "next_weight": 0.6453,
    "trend_components": {
-    "alignment": -0.5788,
+    "alignment": -0.6388,
     "drawdown": -1.0,
-    "momentum": -0.9165
+    "momentum": -0.8717
    },
    "risk_components": {
-    "vol_index": 0.7988,
-    "realized_vol": 0.6175,
+    "vol_index": 0.7978,
+    "realized_vol": 0.6016,
     "rates": 0.0,
     "fx": 0.0,
     "credit": 0.0,
@@ -4835,36 +4835,27 @@
    },
    "indices": {
     "KOSPI": {
-     "close": 5131.24,
-     "sma20": 5102.85,
-     "sma60": 5733.64,
-     "sma120": 6380.13,
-     "drawdown": -0.437,
-     "vol_20d": 0.5927,
-     "roc_3m": -0.2705,
-     "trend_score": -0.8307
+     "close": 5010.04,
+     "sma20": 5104.93,
+     "sma60": 5705.17,
+     "sma120": 6345.92,
+     "drawdown": -0.4503,
+     "vol_20d": 0.5914,
+     "roc_3m": -0.2749,
+     "trend_score": -0.8477
     },
     "KOSDAQ": {
-     "close": 734.17,
-     "sma20": 698.26,
-     "sma60": 753.85,
-     "sma120": 785.79,
-     "drawdown": -0.4013,
-     "vol_20d": 0.5665,
-     "roc_3m": -0.1228,
-     "trend_score": -0.7186
+     "close": 740.52,
+     "sma20": 702.79,
+     "sma60": 752.59,
+     "sma120": 783.9,
+     "drawdown": -0.3961,
+     "vol_20d": 0.5564,
+     "roc_3m": -0.0976,
+     "trend_score": -0.7062
     }
    },
    "history": [
-    {
-     "date": "2025-12-22",
-     "index": 4105.93,
-     "trend": 0.744,
-     "risk": 0.2873,
-     "target": 0.9041,
-     "executed": 0.8894,
-     "regime": 1
-    },
     {
      "date": "2025-12-23",
      "index": 4117.32,
@@ -7123,6 +7114,15 @@
      "target": 0.6661,
      "executed": 0.6453,
      "regime": 3
+    },
+    {
+     "date": "2026-12-15",
+     "index": 5010.04,
+     "trend": -0.777,
+     "risk": 0.3364,
+     "target": 0.6662,
+     "executed": 0.6453,
+     "regime": 3
     }
    ]
   }
@@ -7147,9 +7147,9 @@
     "regime_name": "하락 방어"
    },
    "KR": {
-    "trend": -0.7747,
-    "risk": 0.3385,
-    "target": 0.6661,
+    "trend": -0.777,
+    "risk": 0.3364,
+    "target": 0.6662,
     "executed": 0.6453,
     "regime": 3,
     "regime_name": "하락 방어"
@@ -7162,25 +7162,25 @@
     "desc": "미·한 −8%, VIX 24",
     "markets": {
      "US": {
-      "trend": -0.7679,
-      "risk": 0.4037,
-      "target": 0.6541,
-      "executed": 0.6777,
+      "trend": -0.7712,
+      "risk": 0.3952,
+      "target": 0.6553,
+      "executed": 0.6718,
       "regime": 3,
       "regime_name": "하락 방어"
      },
      "US_TECH": {
-      "trend": -0.9369,
-      "risk": 0.4147,
-      "target": 0.6265,
-      "executed": 0.6326,
+      "trend": -0.9384,
+      "risk": 0.399,
+      "target": 0.6294,
+      "executed": 0.6311,
       "regime": 3,
       "regime_name": "하락 방어"
      },
      "KR": {
-      "trend": -0.8902,
-      "risk": 0.3833,
-      "target": 0.6398,
+      "trend": -0.8883,
+      "risk": 0.383,
+      "target": 0.6402,
       "executed": 0.6453,
       "regime": 3,
       "regime_name": "하락 방어"
@@ -7193,26 +7193,26 @@
     "desc": "미 10년물 +60bp, 미·한 −10%, 원/달러 +4%",
     "markets": {
      "US": {
-      "trend": -0.7928,
-      "risk": 0.701,
+      "trend": -0.7961,
+      "risk": 0.6895,
       "target": 0.6,
       "executed": 0.6,
       "regime": 4,
       "regime_name": "최대 방어 / 공포"
      },
      "US_TECH": {
-      "trend": -0.9407,
-      "risk": 0.7057,
+      "trend": -0.9422,
+      "risk": 0.6895,
       "target": 0.6,
-      "executed": 0.6246,
+      "executed": 0.6202,
       "regime": 4,
       "regime_name": "최대 방어 / 공포"
      },
      "KR": {
-      "trend": -0.9032,
-      "risk": 0.625,
+      "trend": -0.9008,
+      "risk": 0.6233,
       "target": 0.6,
-      "executed": 0.6087,
+      "executed": 0.6062,
       "regime": 4,
       "regime_name": "최대 방어 / 공포"
      }
@@ -7224,26 +7224,26 @@
     "desc": "원/달러 +12%, 코스피 −15%, 미국 −3%",
     "markets": {
      "US": {
-      "trend": -0.6712,
-      "risk": 0.5459,
-      "target": 0.6401,
-      "executed": 0.67,
+      "trend": -0.6746,
+      "risk": 0.5393,
+      "target": 0.641,
+      "executed": 0.6684,
       "regime": 3,
       "regime_name": "하락 방어"
      },
      "US_TECH": {
-      "trend": -0.9093,
-      "risk": 0.556,
-      "target": 0.6024,
-      "executed": 0.6237,
+      "trend": -0.9107,
+      "risk": 0.5421,
+      "target": 0.605,
+      "executed": 0.6321,
       "regime": 4,
       "regime_name": "최대 방어 / 공포"
      },
      "KR": {
-      "trend": -0.924,
-      "risk": 0.5669,
+      "trend": -0.921,
+      "risk": 0.5662,
       "target": 0.6,
-      "executed": 0.6109,
+      "executed": 0.6129,
       "regime": 4,
       "regime_name": "최대 방어 / 공포"
      }
@@ -7255,26 +7255,26 @@
     "desc": "신용 +1.5%p, VIX 55, 미 −20%, 한 −25%",
     "markets": {
      "US": {
-      "trend": -0.843,
-      "risk": 0.6622,
+      "trend": -0.8463,
+      "risk": 0.6574,
       "target": 0.6,
-      "executed": 0.6002,
+      "executed": 0.6,
       "regime": 4,
       "regime_name": "최대 방어 / 공포"
      },
      "US_TECH": {
-      "trend": -0.9493,
-      "risk": 0.643,
+      "trend": -0.9507,
+      "risk": 0.6349,
       "target": 0.6,
       "executed": 0.6253,
       "regime": 4,
       "regime_name": "최대 방어 / 공포"
      },
      "KR": {
-      "trend": -0.9435,
-      "risk": 0.5788,
+      "trend": -0.9412,
+      "risk": 0.5771,
       "target": 0.6,
-      "executed": 0.6074,
+      "executed": 0.6061,
       "regime": 4,
       "regime_name": "최대 방어 / 공포"
      }
@@ -7286,26 +7286,26 @@
     "desc": "10일 만에 −30%, VIX 75",
     "markets": {
      "US": {
-      "trend": -0.8599,
-      "risk": 0.6751,
+      "trend": -0.8632,
+      "risk": 0.6722,
       "target": 0.6,
-      "executed": 0.6013,
+      "executed": 0.6003,
       "regime": 4,
       "regime_name": "최대 방어 / 공포"
      },
      "US_TECH": {
-      "trend": -0.9535,
-      "risk": 0.6588,
+      "trend": -0.9549,
+      "risk": 0.6531,
       "target": 0.6,
       "executed": 0.6241,
       "regime": 4,
       "regime_name": "최대 방어 / 공포"
      },
      "KR": {
-      "trend": -0.9488,
-      "risk": 0.6056,
+      "trend": -0.9469,
+      "risk": 0.6003,
       "target": 0.6,
-      "executed": 0.6037,
+      "executed": 0.6132,
       "regime": 4,
       "regime_name": "최대 방어 / 공포"
      }
@@ -7742,24 +7742,24 @@
  "sectors_kr": {
   "universe": "KR",
   "label": "KOSPI200 섹터 ETF (TIGER 200)",
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "benchmark": {
    "ticker": "069500",
    "name": "KODEX 200",
-   "ret_6m": -0.3546,
-   "trend": -0.8402
+   "ret_6m": -0.3983,
+   "trend": -0.86
   },
   "sectors": [
    {
     "ticker": "139260",
     "name": "IT",
-    "trend": -0.832,
-    "score": 0.2526,
-    "rel_6m": -0.0973,
-    "ret_1m": -0.0363,
-    "ret_3m": -0.3229,
-    "ret_6m": -0.4174,
-    "drawdown": -0.5444,
+    "trend": -0.8498,
+    "score": 0.1694,
+    "rel_6m": -0.0715,
+    "ret_1m": 0.0204,
+    "ret_3m": -0.3152,
+    "ret_6m": -0.4413,
+    "drawdown": -0.5508,
     "above_sma200": false,
     "rank": 1,
     "leader": false
@@ -7767,83 +7767,83 @@
    {
     "ticker": "139220",
     "name": "건설",
-    "trend": -0.7025,
-    "score": 0.2091,
-    "rel_6m": 0.3233,
-    "ret_1m": -0.0116,
-    "ret_3m": -0.1802,
-    "ret_6m": -0.146,
-    "drawdown": -0.3644,
+    "trend": -0.7086,
+    "score": 0.1186,
+    "rel_6m": 0.3155,
+    "ret_1m": -0.0067,
+    "ret_3m": -0.2005,
+    "ret_6m": -0.2085,
+    "drawdown": -0.3779,
     "above_sma200": false,
     "rank": 2,
     "leader": false
    },
    {
-    "ticker": "139270",
-    "name": "금융",
-    "trend": -0.7188,
-    "score": 0.0211,
-    "rel_6m": 0.3537,
-    "ret_1m": -0.0253,
-    "ret_3m": -0.1586,
-    "ret_6m": -0.1263,
-    "drawdown": -0.2114,
-    "above_sma200": false,
-    "rank": 3,
-    "leader": false
-   },
-   {
     "ticker": "227540",
     "name": "헬스케어",
-    "trend": 0.1213,
-    "score": 0.0074,
-    "rel_6m": 0.7742,
-    "ret_1m": 0.0601,
-    "ret_3m": 0.0905,
-    "ret_6m": 0.1451,
-    "drawdown": -0.189,
+    "trend": 0.1289,
+    "score": -0.0164,
+    "rel_6m": 0.8218,
+    "ret_1m": 0.014,
+    "ret_3m": 0.0743,
+    "ret_6m": 0.0962,
+    "drawdown": -0.2191,
     "above_sma200": true,
-    "rank": 4,
+    "rank": 3,
     "leader": true
+   },
+   {
+    "ticker": "139270",
+    "name": "금융",
+    "trend": -0.7588,
+    "score": -0.0187,
+    "rel_6m": 0.3098,
+    "ret_1m": -0.095,
+    "ret_3m": -0.2233,
+    "ret_6m": -0.2119,
+    "drawdown": -0.2603,
+    "above_sma200": false,
+    "rank": 4,
+    "leader": false
    },
    {
     "ticker": "227560",
     "name": "생활소비재",
-    "trend": -0.5706,
-    "score": -0.0778,
-    "rel_6m": 0.4395,
-    "ret_1m": 0.0715,
-    "ret_3m": -0.0447,
-    "ret_6m": -0.071,
-    "drawdown": -0.1781,
+    "trend": -0.5744,
+    "score": -0.0801,
+    "rel_6m": 0.5229,
+    "ret_1m": 0.0381,
+    "ret_3m": -0.0704,
+    "ret_6m": -0.0837,
+    "drawdown": -0.1912,
     "above_sma200": false,
     "rank": 5,
     "leader": false
    },
    {
-    "ticker": "139250",
-    "name": "에너지화학",
-    "trend": -0.7531,
-    "score": -0.0948,
-    "rel_6m": 0.264,
-    "ret_1m": 0.071,
-    "ret_3m": -0.2036,
-    "ret_6m": -0.1842,
-    "drawdown": -0.2991,
+    "ticker": "139290",
+    "name": "경기소비재",
+    "trend": -0.7131,
+    "score": -0.1158,
+    "rel_6m": 0.1214,
+    "ret_1m": 0.0041,
+    "ret_3m": -0.1083,
+    "ret_6m": -0.3253,
+    "drawdown": -0.3868,
     "above_sma200": false,
     "rank": 6,
     "leader": false
    },
    {
-    "ticker": "139290",
-    "name": "경기소비재",
-    "trend": -0.712,
-    "score": -0.0958,
-    "rel_6m": 0.1084,
-    "ret_1m": 0.0282,
-    "ret_3m": -0.0962,
-    "ret_6m": -0.2847,
-    "drawdown": -0.3759,
+    "ticker": "139250",
+    "name": "에너지화학",
+    "trend": -0.7506,
+    "score": -0.1355,
+    "rel_6m": 0.2943,
+    "ret_1m": 0.0729,
+    "ret_3m": -0.1964,
+    "ret_6m": -0.2212,
+    "drawdown": -0.3166,
     "above_sma200": false,
     "rank": 7,
     "leader": false
@@ -7851,13 +7851,13 @@
    {
     "ticker": "227550",
     "name": "산업재",
-    "trend": -0.7451,
-    "score": -0.1294,
-    "rel_6m": 0.2449,
-    "ret_1m": 0.1001,
-    "ret_3m": -0.1656,
-    "ret_6m": -0.1966,
-    "drawdown": -0.3944,
+    "trend": -0.7446,
+    "score": -0.1496,
+    "rel_6m": 0.2979,
+    "ret_1m": 0.0828,
+    "ret_3m": -0.1769,
+    "ret_6m": -0.2191,
+    "drawdown": -0.4027,
     "above_sma200": false,
     "rank": 8,
     "leader": false
@@ -7865,13 +7865,13 @@
    {
     "ticker": "315270",
     "name": "커뮤니케이션",
-    "trend": -0.8201,
-    "score": -0.1779,
-    "rel_6m": 0.248,
-    "ret_1m": -0.0359,
-    "ret_3m": -0.1155,
-    "ret_6m": -0.1945,
-    "drawdown": -0.3058,
+    "trend": -0.8119,
+    "score": -0.2042,
+    "rel_6m": 0.266,
+    "ret_1m": -0.0526,
+    "ret_3m": -0.1263,
+    "ret_6m": -0.2383,
+    "drawdown": -0.3153,
     "above_sma200": false,
     "rank": 9,
     "leader": false
@@ -7879,13 +7879,13 @@
    {
     "ticker": "139240",
     "name": "철강소재",
-    "trend": -0.7412,
-    "score": -0.2194,
-    "rel_6m": 0.2706,
-    "ret_1m": 0.0639,
-    "ret_3m": -0.1875,
-    "ret_6m": -0.18,
-    "drawdown": -0.4316,
+    "trend": -0.7357,
+    "score": -0.2471,
+    "rel_6m": 0.293,
+    "ret_1m": 0.076,
+    "ret_3m": -0.1747,
+    "ret_6m": -0.222,
+    "drawdown": -0.4338,
     "above_sma200": false,
     "rank": 10,
     "leader": false
@@ -7893,13 +7893,13 @@
    {
     "ticker": "139230",
     "name": "중공업",
-    "trend": -0.7855,
-    "score": -0.4188,
-    "rel_6m": -0.1599,
-    "ret_1m": 0.038,
-    "ret_3m": -0.3686,
-    "ret_6m": -0.4578,
-    "drawdown": -0.5926,
+    "trend": -0.7824,
+    "score": -0.4501,
+    "rel_6m": -0.1419,
+    "ret_1m": 0.0688,
+    "ret_3m": -0.3732,
+    "ret_6m": -0.4837,
+    "drawdown": -0.5921,
     "above_sma200": false,
     "rank": 11,
     "leader": false
@@ -7914,25 +7914,25 @@
    {
     "ticker": "091160",
     "name": "반도체",
-    "trend": -0.8906,
-    "score": 0.1396,
-    "rel_6m": -0.1466,
-    "ret_1m": -0.1167,
-    "ret_3m": -0.3644,
-    "ret_6m": -0.4492,
-    "drawdown": -0.5379,
+    "trend": -0.9025,
+    "score": 0.0363,
+    "rel_6m": -0.149,
+    "ret_1m": -0.0367,
+    "ret_3m": -0.3297,
+    "ret_6m": -0.488,
+    "drawdown": -0.5413,
     "above_sma200": false
    },
    {
     "ticker": "305720",
     "name": "2차전지",
-    "trend": -0.6924,
-    "score": -0.1782,
-    "rel_6m": 0.2594,
-    "ret_1m": 0.0415,
-    "ret_3m": -0.1337,
-    "ret_6m": -0.1872,
-    "drawdown": -0.416,
+    "trend": -0.6797,
+    "score": -0.2144,
+    "rel_6m": 0.2711,
+    "ret_1m": 0.0575,
+    "ret_3m": -0.1168,
+    "ret_6m": -0.2352,
+    "drawdown": -0.4228,
     "above_sma200": false
    }
   ],
@@ -8095,14 +8095,14 @@
    },
    "2026-12": {
     "139260": 1,
-    "139270": 3,
-    "139250": 6,
+    "139270": 4,
+    "139250": 7,
     "139230": 11,
     "139240": 10,
     "139220": 2,
-    "139290": 7,
+    "139290": 6,
     "227560": 5,
-    "227540": 4,
+    "227540": 3,
     "227550": 8,
     "315270": 9
    }
@@ -8111,13 +8111,27 @@
  "signal_log": {
   "KR": {
    "since": "2026-10-23",
-   "days": 37,
-   "model_return": -0.0482,
-   "index_return": -0.0755,
+   "days": 38,
+   "model_return": -0.0627,
+   "index_return": -0.0973,
    "regime_changes": 0,
    "trades": 1,
    "revised_days": 2,
    "rows": [
+    {
+     "as_of": "2026-12-15",
+     "close": 5010.04,
+     "trend": -0.777,
+     "risk": 0.3364,
+     "regime": 3,
+     "target": 0.6662,
+     "executed": 0.6453,
+     "next_weight": 0.6453,
+     "action": "HOLD",
+     "first_action": "HOLD",
+     "first_next_weight": 0.6453,
+     "revisions": 0
+    },
     {
      "as_of": "2026-12-14",
      "close": 5131.24,
@@ -8517,20 +8531,6 @@
      "risk": 0.3577,
      "regime": 3,
      "target": 0.6729,
-     "executed": 0.6891,
-     "next_weight": 0.6891,
-     "action": "HOLD",
-     "first_action": "HOLD",
-     "first_next_weight": 0.6891,
-     "revisions": 0
-    },
-    {
-     "as_of": "2026-11-03",
-     "close": 5648.79,
-     "trend": -0.6767,
-     "risk": 0.3316,
-     "regime": 3,
-     "target": 0.6822,
      "executed": 0.6891,
      "next_weight": 0.6891,
      "action": "HOLD",
