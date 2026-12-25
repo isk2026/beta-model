@@ -1,8 +1,8 @@
 {
  "meta": {
-  "fetched_at": "2026-12-26T00:48+09:00",
+  "fetched_at": "2026-12-26T01:56+09:00",
   "vkospi_source": "krx+proxy",
-  "kr_credit_source": "ecos",
+  "kr_credit_source": null,
   "tickers": {
    "SPX": "^GSPC",
    "NDX": "^IXIC",
@@ -104,10 +104,6 @@
    "value": 1.58,
    "chg_10d": 0.02
   },
-  "KR_CREDIT": {
-   "value": 0.687,
-   "chg_10d": 0.002
-  },
   "BREADTH_EW": {
    "value": 0.0748,
    "chg_10d": 0.0058
@@ -123,10 +119,6 @@
   "CCC_BB": {
    "value": 11.24,
    "chg_10d": -0.3
-  },
-  "KR_FOREIGN_60D": {
-   "value": -0.0102,
-   "chg_10d": 0.001
   }
  },
  "markets": {
@@ -2469,12 +2461,12 @@
    },
    "as_of": "2026-12-24",
    "allocation": {
-    "trend_score": -0.6595179032573604,
+    "trend_score": -0.6595179119973473,
     "risk_score": 0.19153767114912745,
-    "base_weight": 0.7510723145113959,
+    "base_weight": 0.7510723132003979,
     "risk_deduction": 0.038307534229825496,
-    "stock_weight": 0.7127647802815704,
-    "cash_weight": 0.2872352197184296,
+    "stock_weight": 0.7127647789705724,
+    "cash_weight": 0.28723522102942756,
     "regime": 3,
     "regime_name": "하락 방어",
     "regime_raw": 3
