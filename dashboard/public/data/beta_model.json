@@ -1,6 +1,6 @@
 {
  "meta": {
-  "fetched_at": "2026-12-31T16:32+09:00",
+  "fetched_at": "2027-01-01T00:49+09:00",
   "vkospi_source": "krx+proxy",
   "kr_credit_source": "ecos",
   "tickers": {
@@ -117,12 +117,12 @@
    "chg_10d": -0.3636
   },
   "HY_SPREAD": {
-   "value": 3.51,
-   "chg_10d": -0.4
+   "value": 3.56,
+   "chg_10d": -0.35
   },
   "CCC_BB": {
-   "value": 11.31,
-   "chg_10d": 0.02
+   "value": 11.35,
+   "chg_10d": 0.06
   },
   "KR_FOREIGN_60D": {
    "value": -0.0099,
@@ -2469,12 +2469,12 @@
    },
    "as_of": "2026-12-30",
    "allocation": {
-    "trend_score": -0.6574098118598578,
+    "trend_score": -0.6574098118873211,
     "risk_score": 0.2733258049044573,
-    "base_weight": 0.7513885282210213,
+    "base_weight": 0.7513885282169018,
     "risk_deduction": 0.05466516098089146,
-    "stock_weight": 0.6967233672401298,
-    "cash_weight": 0.30327663275987016,
+    "stock_weight": 0.6967233672360104,
+    "cash_weight": 0.30327663276398964,
     "regime": 3,
     "regime_name": "하락 방어",
     "regime_raw": 3
