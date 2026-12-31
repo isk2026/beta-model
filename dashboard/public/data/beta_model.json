@@ -1,6 +1,6 @@
 {
  "meta": {
-  "fetched_at": "2026-12-31T12:39+09:00",
+  "fetched_at": "2026-12-31T16:32+09:00",
   "vkospi_source": "krx+proxy",
   "kr_credit_source": "ecos",
   "tickers": {
@@ -97,8 +97,8 @@
    "chg_10d": 7.3101
   },
   "DXY": {
-   "value": 106.959,
-   "chg_10d": 1.239
+   "value": 107.0,
+   "chg_10d": 1.28
   },
   "BAA_SPREAD": {
    "value": 1.57,
@@ -135,12 +135,12 @@
    "index_weights": null,
    "as_of": "2026-12-30",
    "allocation": {
-    "trend_score": -0.26042024352212123,
+    "trend_score": -0.2604201894593117,
     "risk_score": 0.28766843438652906,
-    "base_weight": 0.8109369634716818,
+    "base_weight": 0.8109369715811032,
     "risk_deduction": 0.05753368687730581,
-    "stock_weight": 0.7534032765943759,
-    "cash_weight": 0.2465967234056241,
+    "stock_weight": 0.7534032847037975,
+    "cash_weight": 0.24659671529620253,
     "regime": 3,
     "regime_name": "하락 방어",
     "regime_raw": 3
@@ -2469,12 +2469,12 @@
    },
    "as_of": "2026-12-30",
    "allocation": {
-    "trend_score": -0.6574098198583466,
+    "trend_score": -0.6574098118598578,
     "risk_score": 0.2733258049044573,
-    "base_weight": 0.751388527021248,
+    "base_weight": 0.7513885282210213,
     "risk_deduction": 0.05466516098089146,
-    "stock_weight": 0.6967233660403566,
-    "cash_weight": 0.30327663395964344,
+    "stock_weight": 0.6967233672401298,
+    "cash_weight": 0.30327663275987016,
     "regime": 3,
     "regime_name": "하락 방어",
     "regime_raw": 3
